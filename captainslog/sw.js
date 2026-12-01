@@ -1,7 +1,7 @@
 /* Captain's Log service worker.
    The page is network first (so an update reaches every phone), pictures are cache first.
    It only ever touches caches whose name starts "lvcl-": other apps on the same github.io site are left alone. */
-const CACHE = 'lvcl-v4';
+const CACHE = 'lvcl-v5';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'img/icon-192.png', 'img/apple-touch-icon.png', 'img/favicon.png'];
 
 self.addEventListener('install', e => {
